@@ -1,6 +1,6 @@
 # CSV Mailer
 
-Windows application to prepare emails to a list of recipients from a CSV file.
+Windows application to prepare emails to a list of recipients from a CSV file. Can be used to send emails to schools, universities, etc... from a mail template.
 
 ## Features
 

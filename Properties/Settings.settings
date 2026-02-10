@@ -1,0 +1,35 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="CSVMailer.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="subject_es" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Consulta</Value>
+    </Setting>
+    <Setting Name="subject_fr" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Demande de renseignements</Value>
+    </Setting>
+    <Setting Name="body_es" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Hola {%NAME%},
+
+Me estoy comunicando con usted con respecto a...
+
+Atentamente,</Value>
+    </Setting>
+    <Setting Name="body_fr" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Bonjour {%NAME%},
+
+Je vous contacte au sujet de...
+
+Cordialement,</Value>
+    </Setting>
+    <Setting Name="attachments_es" Type="System.String" Scope="User">
+      <Value Profile="(Default)">..\..\AttachmentsExamples\dummy1_ES.txt,..\..\AttachmentsExamples\dummy2_ES.txt</Value>
+    </Setting>
+    <Setting Name="attachments_fr" Type="System.String" Scope="User">
+      <Value Profile="(Default)">..\..\AttachmentsExamples\dummy1_FR.txt,..\..\AttachmentsExamples\dummy2_FR.txt</Value>
+    </Setting>
+    <Setting Name="langages" Type="System.String" Scope="User">
+      <Value Profile="(Default)">es,fr</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>
